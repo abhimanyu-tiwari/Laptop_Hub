@@ -23,20 +23,19 @@ const App = () => (
         <TooltipProvider>
           <Toaster />
           <Sonner />
-          <BrowserRouter>
-            <Routes>
-              <Route path="/" element={<Index />} />
-              <Route path="/laptops" element={<Laptops />} />
-              <Route path="/brand/:brandId" element={<Laptops />} />
-              <Route path="/product/:productId" element={<ProductDetail />} />
-              <Route path="/cart" element={<Cart />} />
-              <Route path="/checkout" element={<Checkout />} />
-              <Route path="/auth" element={<Auth />} />
-              <Route path="/orders" element={<Orders />} />
-              {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </BrowserRouter>
+          <BrowserRouter basename="/Laptop_Hub">
+  <Routes>
+    <Route path="/" element={<Index />} />
+    <Route path="/laptops" element={<Laptops />} />
+    <Route path="/brand/:brandId" element={<Laptops />} />
+    <Route path="/product/:productId" element={<ProductDetail />} />
+    <Route path="/cart" element={<Cart />} />
+    <Route path="/checkout" element={<Checkout />} />
+    <Route path="/auth" element={<Auth />} />
+    <Route path="/orders" element={<Orders />} />
+    <Route path="*" element={<NotFound />} />
+  </Routes>
+</BrowserRouter>
         </TooltipProvider>
       </CartProvider>
     </AuthProvider>
