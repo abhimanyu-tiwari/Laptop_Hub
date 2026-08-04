@@ -1,73 +1,142 @@
-# Welcome to your Lovable project
+# 💻 Laptop Hub
 
-## Project info
+A modern and responsive Laptop E-Commerce website built using React, TypeScript, Vite and Tailwind CSS.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Live Demo
 
-## How can I edit this code?
+🔗 https://abhimanyu-tiwari.github.io/Laptop_Hub/
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## 📸 Preview
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+> Add screenshots of your project here.
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## ✨ Features
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Responsive UI Design
+- Product Listing
+- Product Details Page
+- Category-wise Browsing
+- Shopping Cart
+- Checkout Page
+- User Authentication UI
+- Order History
+- Modern UI Components
+- Fast Performance
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🛠️ Tech Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Frontend
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
 
-# Step 3: Install the necessary dependencies.
-npm i
+### State Management
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+- React Context API
+
+### Routing
+
+- React Router DOM
+
+### API
+
+- React Query (TanStack Query)
+
+---
+
+## 📂 Project Structure
+
+```
+src
+│
+├── assets
+├── components
+├── context
+├── data
+├── hooks
+├── pages
+├── lib
+└── main.tsx
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/abhimanyu-tiwari/Laptop_Hub.git
+```
+
+Move into the project folder
+
+```bash
+cd Laptop_Hub
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start development server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Build for production
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+npm run build
+```
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📱 Screens
 
-## What technologies are used for this project?
+- Home
+- Laptop Listing
+- Product Details
+- Shopping Cart
+- Checkout
+- Login
+- Orders
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 🎯 Future Improvements
 
-## How can I deploy this project?
+- Payment Gateway
+- Wishlist
+- Product Search
+- Product Filter
+- Admin Dashboard
+- Backend Integration
+- JWT Authentication
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## 👨‍💻 Author
 
-Yes, you can!
+**Abhimanyu Tiwari**
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Java Full Stack Developer
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+GitHub:
+https://github.com/abhimanyu-tiwari
+
+---
+
+⭐ If you like this project, don't forget to give it a Star.
